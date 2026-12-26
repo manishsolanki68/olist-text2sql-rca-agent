@@ -8,8 +8,8 @@
 
 An end-to-end analytics and decision-intelligence system built on the **Olist Brazilian E-Commerce** relational dataset (99,441 orders across 9 normalized tables). It combines a **LangGraph self-correcting Text-to-SQL & Root-Cause Analysis (RCA) agent** over **DuckDB** with a **LightGBM + CatBoost + XGBoost late-delivery risk model** and **SHAP explainability** hosted on **Hugging Face Hub**.
 
-> **Live Demo:** `https://olist-text2sql-rca-agent-4wvb9ovrrune5hpgd82tuy.streamlit.app/`  
-> **Model Weights & Artifacts:** `https://huggingface.co/manishsolanki68/olist-rca-models`
+> **Live Demo:** [Open Live Streamlit App](https://olist-text2sql-rca-agent-4wvb9ovrrune5hpgd82tuy.streamlit.app/)  
+> **Model Weights & Artifacts:** [Hugging Face Hub — olist-rca-models](https://huggingface.co/manishsolanki68/olist-rca-models) 
 
 ## Architecture
 
