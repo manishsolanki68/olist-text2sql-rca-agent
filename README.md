@@ -9,7 +9,17 @@
 An end-to-end analytics and decision-intelligence system built on the **Olist Brazilian E-Commerce** relational dataset (99,441 orders across 9 normalized tables). It combines a **LangGraph self-correcting Text-to-SQL & Root-Cause Analysis (RCA) agent** over **DuckDB** with a **LightGBM + CatBoost + XGBoost late-delivery risk model** and **SHAP explainability** hosted on **Hugging Face Hub**.
 
 > **Live Demo:** [Open Live Streamlit App](https://olist-text2sql-rca-agent-4wvb9ovrrune5hpgd82tuy.streamlit.app/)  
-> **Model Weights & Artifacts:** [Hugging Face Hub — olist-rca-models](https://huggingface.co/manishsolanki68/olist-rca-models) 
+> **Model Weights & Artifacts:** [Hugging Face Hub — olist-rca-models](https://huggingface.co/manishsolanki68/olist-rca-models)
+
+## App Preview
+
+<img width="1354" height="549" alt="image" src="https://github.com/user-attachments/assets/59f464d0-178f-4006-9829-22c12c3490cf" />
+<img width="1358" height="596" alt="image" src="https://github.com/user-attachments/assets/21618b10-adba-44ba-8296-652b9ba662c2" />
+<img width="1354" height="546" alt="image" src="https://github.com/user-attachments/assets/5a149aab-4d21-4a4b-a4ef-4180471e30c6" />
+<img width="1352" height="495" alt="image" src="https://github.com/user-attachments/assets/f0f51af9-c648-410b-a225-6da45ed2d81d" />
+<img width="1358" height="550" alt="image" src="https://github.com/user-attachments/assets/819bc6dc-cb92-42ba-8da0-8e2a4c8e026e" />
+<img width="1357" height="553" alt="image" src="https://github.com/user-attachments/assets/72de8215-367a-472c-8ac5-f5d2a65c3c59" />
+
 
 ## Architecture
 
