@@ -93,28 +93,13 @@ def render_chart(df: pd.DataFrame, chart_spec: dict) -> None:
     st.plotly_chart(fig, use_container_width=True)
 
 
+provider = "gemini"
+model_name = "gemini-3.5-flash-lite"
+api_key = get_secret("GOOGLE_API_KEY")
+hf_repo = get_secret("HF_REPO_ID", "manishsolanki68/olist-rca-models")
+
 with st.sidebar:
-    st.header("Configuration")
-    provider = st.selectbox("LLM Provider", ["gemini", "groq"], index=0)
-    default_model = "gemini-3.5-flash-lite" if provider == "gemini" else "llama-3.3-70b-versatile"
-    model_name = st.text_input("Model Name", value=default_model)
-
-    secret_key_name = "GOOGLE_API_KEY" if provider == "gemini" else "GROQ_API_KEY"
-    stored_key = get_secret(secret_key_name)
-    api_key = st.text_input(
-        f"{provider.title()} API Key",
-        value=stored_key,
-        type="password",
-        help="Loaded automatically from Streamlit Secrets when deployed.",
-    )
-    hf_repo = st.text_input(
-        "Hugging Face Repo ID (optional)",
-        value=get_secret("HF_REPO_ID"),
-        placeholder="username/olist-rca-models",
-    )
-
-    st.divider()
-    st.caption("Sample Executive Prompts")
+    st.header("Sample Executive Prompts")
     sample_prompts = [
         "Why did customer review scores drop for late deliveries across states?",
         "What are the top 10 product categories by delivered GMV and their late delivery rates?",
@@ -124,8 +109,7 @@ with st.sidebar:
     for idx, prompt_text in enumerate(sample_prompts):
         if st.button(prompt_text, key=f"sample_{idx}", use_container_width=True):
             st.session_state["active_question"] = prompt_text
-
-
+            
 st.title("Enterprise Text-to-SQL & Root-Cause Analysis Agent")
 st.caption("Powered by DuckDB, LangGraph Self-Correcting SQL, and Hugging Face LightGBM Risk Weights")
 
